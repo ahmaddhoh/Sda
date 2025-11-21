@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Concrete Doctor - كونكريت دكتور",
+  "description": "تطبيق ذكي لتشخيص مشاكل الخرسانة، تحليل الشروخ، وتقديم خطط الصيانة باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
